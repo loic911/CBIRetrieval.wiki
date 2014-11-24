@@ -10,10 +10,10 @@ Each image must be indexed on a server before appearing in the CBIR results.
 
 ### Execute
 
-`./indexer host port image synchrone storage id propertiesKeys propertiesValue`
+``./indexer host port image synchrone storage id propertiesKeys propertiesValue
 
 Example:
 
-`./indexer.sh localhost 1234 http://personalphdenis.appspot.com/images/cbir.png
+``./indexer.sh localhost 1234 http://personalphdenis.appspot.com/images/cbir.png
 
-./indexer.sh test 123 http://personalphdenis.appspot.com/images/cbir.png true abc 56 date,path 20141122,cbir.png`
+``./indexer.sh test 123 http://personalphdenis.appspot.com/images/cbir.png true abc 56 date,path 20141122,cbir.png
