@@ -11,7 +11,9 @@ For performance reason, the delete method just remove image from results, it doe
 
     ./purger.sh host port
 
-    ./deleter.sh localhost 1234
+Example:
+
+    ./purger.sh localhost 1234
 
 See the indexer Constructor from RetrievalIndexer section.
 The method is:
