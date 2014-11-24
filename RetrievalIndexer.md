@@ -27,7 +27,7 @@ bar | bar  | bar
 baz | baz  | baz
 
 index | name | description | type
-----|------|----
+----|------|----|----
 0 | Host  | A RetrievalServer host | String
 1 | Port  | A RetrievalServer port | String
 2 | Picture URI  | An image URI (File or URL) | Long
