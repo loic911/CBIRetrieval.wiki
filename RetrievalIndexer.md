@@ -6,7 +6,7 @@ An indexer is a little client that add/delete pictures on a specific server. The
 
 ### Presentation
 
-Each image must be indexed on a server before appearing in the CBIR results.
+    Each image must be indexed on a server before appearing in the CBIR results.
 
 ### Execute
 
