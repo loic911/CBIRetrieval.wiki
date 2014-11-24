@@ -1,4 +1,4 @@
-## Introduction
+## Index image
 
 An indexer is a little client that add/delete pictures on a specific server. The indexer can purge, list images and storages too.
 
