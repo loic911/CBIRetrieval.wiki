@@ -8,7 +8,7 @@ List all images from a specific storage.
 
 ### Execute
 
-    ./images.sh host port
+    ./images.sh host port storageName
 
 ### Parameters/Config
 
@@ -16,3 +16,4 @@ index | name | description | type
 ----|------|----|----
 0 | Host  | A RetrievalServer host | String
 1 | Port  | A RetrievalServer port | String
+2 | StorageName  | A storage name | String
