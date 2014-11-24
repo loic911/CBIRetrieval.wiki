@@ -31,3 +31,48 @@ index | name | description | type
 6 | Picture properties keys (Optional)   | A list of properties keys (comma sep) e.g.: ' name,date,path' | String
 7 | Picture properties values (Optional)   | A list of properties value (comma sep) e.g.: ' 123,test,2014/10/31,/home/myself/mypicture.png' | String
 
+### Code
+
+Link to the javadoc: TODO
+
+Object Server
+
+    public RetrievalIndexerLocalStorage(Storage storage, boolean synchronous)
+
+* storage: index name where the image will be indexed.
+* synchronous: if false, indexer just add the image on the index queue
+You can use the RetrievalIndexerDistantStorage to index a picture in a distant server.
+
+Example
+ 
+    boolean sync = true;
+    RetrievalServer server = ...
+
+    RetrievalIndexer index = new RetrievalIndexerLocalStorage(server.getStorage(“0”),sync); // server.getNextStorage() to take a random storage
+
+Distant Server
+
+    public RetrievalIndexerDistantStorage(String host, int port, String storage, boolean synchronous)
+
+The index method takes the image (File, URL or BufferedImage), an id (optional) and a properties map (optional)
+
+    Long index.index(File file)
+    Long index.index(File file, Map<String,String> properties)
+    Long index.index(File file, Long id)
+    Long index.index(File file, Long id, Map<String,String> properties)
+    Long index.index(URL url)
+    Long index.index(URL url, Map<String,String> properties)
+    Long index.index(URL url, Long id)
+    Long index.index(URL url, Long id, Map<String,String> properties)
+    Long index.index(BufferedImage img)
+    Long index.index(BufferedImage img, Map<String,String> properties)
+    Long index.index(BufferedImage img, Long id)
+    Long index.index(BufferedImage img, Long id, Map<String,String> properties)
+
+
+
+
+
+
+
+
