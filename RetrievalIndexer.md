@@ -20,6 +20,12 @@ Example:
 
 ### Parameters/Config
 
+dog | bird | cat
+----|------|----
+foo | foo  | foo
+bar | bar  | bar
+baz | baz  | baz
+
 index | name | description | type
 ----|------|----
 0 | Host  | A RetrievalServer host | String
