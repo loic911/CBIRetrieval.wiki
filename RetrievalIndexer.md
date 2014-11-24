@@ -28,8 +28,6 @@ index | name | description | type
 3 | Synchrone (Optional)  | If false, indexer just add the image on the index queue. Otherwise, the indexer will wait until the server index the image. | Boolean
 4 | Storage name (Optional)   | The storage name. Use '###EQUITABLY###' to index image on a random storage. If you create N storage, its better to have storage with more or less the same size. | String
 5 | Picture id (Optional)   | The image will be indexed with this id. An id must be unique for a server. | Long
-6 | Picture properties keys (Optional)   | A list of properties keys (comma sep)
-e.g.: ' name,date,path' | String
-7 | Picture properties values (Optional)   | A list of properties value (comma sep)
-e.g.: ' 123,test,2014/10/31,/home/myself/mypicture.png' | String
+6 | Picture properties keys (Optional)   | A list of properties keys (comma sep) e.g.: ' name,date,path' | String
+7 | Picture properties values (Optional)   | A list of properties value (comma sep) e.g.: ' 123,test,2014/10/31,/home/myself/mypicture.png' | String
 
