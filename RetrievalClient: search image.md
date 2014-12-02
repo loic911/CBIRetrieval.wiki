@@ -39,7 +39,7 @@ VECTORPATH | Path for test vectors | testsvectors/
 SIZEOFPATCHRESIZEWIDTH | Max width for windows | 16
 SIZEOFPATCHRESIZEHEIGHT | Max height for windows | 16
 TIMEOUT | Timeout for server communication (0 = no timeout) | 0
-RESIZEMETHOD | Type of resize method for patches | 3
+RESIZEMETHOD | Type of resize method for patches (1=BILL/Graphics2D, 2=PPV/Graphics2D, 3=BILL/AffineTransformOp et 4=PPV/AffineTransformOp) | 3
 
 ### Code
 
