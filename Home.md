@@ -6,6 +6,7 @@ Wikipedia:
 ![Schema](http://loic911.github.io/retrieval/images/PRESENT.jpg)
 
 Quickstart:
+
     bin/server.sh config/ConfigServer.prop 1234
 
     bin/indexer.sh localhost 1234 images/1.jpg sync 1 1
