@@ -5,6 +5,7 @@ Wikipedia:
 "Content-based" means that the s**earch analyzes the contents of the image rather than the metadata such as keywords, tags, or descriptions associated with the image**. The term "content" in this context might refer to **colors, shapes, textures, or any other information that can be derived from the image itself**. 
 ![Schema](http://loic911.github.io/retrieval/images/PRESENT.jpg)
 
+Quickstart:
     bin/server.sh config/ConfigServer.prop 1234
 
     bin/indexer.sh localhost 1234 images/1.jpg sync 1 1
