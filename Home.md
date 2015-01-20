@@ -33,3 +33,10 @@ The result will be:
     1 ====> 1.3519999999999987E-4 //first result is the same image
     5 ====> 4.633333333333334E-6
     2 ====> 3.168548387096774E-6
+
+Documentation:
+* How to run a server
+* How to run index an image
+* How to search for similar images
+* How to delete an image
+* How to get/list data
