@@ -30,6 +30,6 @@ Quickstart:
 
 The result will be:
 
-    1 ====> 1.3519999999999987E-4 //same image as the request image
+    1 ====> 1.3519999999999987E-4 //first result is the same image
     5 ====> 4.633333333333334E-6
     2 ====> 3.168548387096774E-6
