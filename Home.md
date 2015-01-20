@@ -29,6 +29,7 @@ Quickstart:
     bin/client.sh config/ConfigClient.prop localhost:1234 images/1.jpg 3
 
 The result will be:
+
     1 ====> 1.3519999999999987E-4 //same image as the request image
     5 ====> 4.633333333333334E-6
     2 ====> 3.168548387096774E-6
