@@ -5,6 +5,14 @@ Wikipedia:
 "Content-based" means that the s**earch analyzes the contents of the image rather than the metadata such as keywords, tags, or descriptions associated with the image**. The term "content" in this context might refer to **colors, shapes, textures, or any other information that can be derived from the image itself**. 
 ![Schema](http://loic911.github.io/retrieval/images/PRESENT.jpg)
 
+The CBIRetrieval library is:
+* Incremental: You can add new images all over the time.
+* Scalable: Run as many server as you want. Client may search on all server.
+* Flexible: Run as a simple app (command line) or use the JAR in your own JVM app/server (java import)
+* Opensource/Free: Apache 2.0
+
+
+
 Quickstart:
 
     bin/server.sh config/ConfigServer.prop 1234
