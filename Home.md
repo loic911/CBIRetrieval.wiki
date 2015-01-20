@@ -12,7 +12,6 @@ The CBIRetrieval library is:
 * Opensource/Free: Apache 2.0
 
 
-
 Quickstart:
 
     # Start 1 server on port 1234
@@ -34,9 +33,13 @@ The result will be:
     5 ====> 4.633333333333334E-6
     2 ====> 3.168548387096774E-6
 
+**By default, the database is in memory. This means that if the server is shutdown, you need to index again all images. You can use REDIS database instead of MEMORY.**
+
 Documentation:
 * How to run a server
 * How to run index an image
 * How to search for similar images
 * How to delete an image
 * How to get/list data
+* How to use Redis as database
+* How to improve performance
