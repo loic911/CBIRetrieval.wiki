@@ -37,7 +37,7 @@ The result may be something like this:
 
 Documentation:
 * How to run a server: [Link-name2](RetrievalServer:-server)
-* How to run index an image: [Link-name2](/RetrievalServer:-server)
+* How to run index an image: [Link-name2](wiki/RetrievalServer:-server)
 * How to search for similar images
 * How to delete an image
 * How to get/list data
