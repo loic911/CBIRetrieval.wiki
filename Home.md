@@ -15,7 +15,7 @@ The CBIRetrieval library is:
 Quickstart:
 
     # Start 1 server on port 1234
-    bin/server.sh config/ConfigServer.prop 1234
+    bin/server.sh config/ConfigServer.prop 1234 &
 
     # Index image 1,2,3,4,5,6.jpg on this server
     bin/indexer.sh localhost 1234 images/1.jpg sync 1 1
