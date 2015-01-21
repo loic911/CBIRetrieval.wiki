@@ -36,10 +36,11 @@ The result may be something like this:
 **By default, the database is in memory. This means that if the server is shutdown, you need to index again all images. You can use REDIS database instead of MEMORY.**
 
 Documentation:
-* How to run a server
+* How to run a server: [click here](RetrievalServer:-server)
 * How to run index an image
 * How to search for similar images
 * How to delete an image
 * How to get/list data
 * How to use Redis as database
 * How to improve performance
+* How to have a distribued architecture
