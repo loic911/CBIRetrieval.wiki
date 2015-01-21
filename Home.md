@@ -37,8 +37,8 @@ The result may be something like this:
 
 Documentation:
 * [How to run a server](wiki/RetrievalServer:-server)
-* [How to index an image](wiki/RetrievalServer:-index-image)
-* [How to search for similar images](wiki/RetrievalServer:-search-image)
+* [How to index an image](wiki/RetrievalIndexer:-index-image)
+* [How to search for similar images](wiki/RetrievalClient:-search-image)
 * How to delete an image
 * How to get/list data
 * How to use Redis as database
