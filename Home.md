@@ -27,7 +27,7 @@ Quickstart:
     # Search for similar images based on image 1.jpg (ask max 3 images)
     bin/client.sh config/ConfigClient.prop localhost:1234 images/1.jpg 3
 
-The result will be:
+The result may be something like this:
 
     1 ====> 1.3519999999999987E-4 //first result is the same image
     5 ====> 4.633333333333334E-6
