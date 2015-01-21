@@ -6,9 +6,11 @@ A CBIR retrieval search can be made on a server.
 
 ### Execute
 
-    ./server configServerFilePath port
+    ./server configServerFilePath port storeName
 
-    ./server ConfigServer.prop 1234
+    ./server ConfigServer.prop 1234 MEMORY
+
+StoreName (optional) can be MEMORY or REDIS
 
 ### Parameters/Config
 
