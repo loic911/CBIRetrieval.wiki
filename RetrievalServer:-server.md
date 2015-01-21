@@ -10,7 +10,7 @@ A CBIR retrieval search can be made on a server.
 
     ./server ConfigServer.prop 1234 MEMORY
 
-StoreName (optional) can be MEMORY or REDIS
+StoreName (optional) can be MEMORY or REDIS. By default, it takes the value from the ConfigServer.prop file STORENAME
 
 ### Parameters/Config
 
@@ -76,8 +76,8 @@ Check the ConfigServer.prop file
 	###
 	#######################################################
 
-	# Store name: MEMORY, KYOTO, KYOTOSINGLEFILE, REDIS, NESSDB, BDB, ...
-	STORENAME=KYOTOSINGLEFILE
+	# Store name: MEMORY, REDIS, NESSDB, BDB, ...
+	STORENAME=REDIS
 
 	# Path of index files
 	INDEXPATH=index/
