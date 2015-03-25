@@ -22,7 +22,7 @@ Quickstart:
     # Start 1 server on port 1234
     bin/server.sh config/ConfigServer.prop 1234 &
 
-    # Index image 1,2,3,4,5,6.jpg on this server
+    # Index image 1,2,3,4,5,6.jpg on this server. We only use one storage (storage "1")
     bin/indexer.sh localhost 1234 images/1.jpg sync 1 1
     bin/indexer.sh localhost 1234 images/2.jpg sync 1 2
     bin/indexer.sh localhost 1234 images/3.jpg sync 1 3
