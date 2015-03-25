@@ -41,6 +41,7 @@ The result may be something like this:
 **By default, the database is in memory. This means that if the server is shutdown, you need to index again all images. You can use REDIS database instead of MEMORY.**
 
 Documentation:
+* [Home/Quickstart](https://github.com/loic911/CBIRetrieval/wiki)
 * [How to run a server](wiki/RetrievalServer:-server)
 * [How to index an image](wiki/RetrievalIndexer:-index-image)
 * [How to search for similar images](wiki/RetrievalClient:-search-image)
