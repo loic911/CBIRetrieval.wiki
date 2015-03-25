@@ -7,9 +7,14 @@ Wikipedia:
 
 The CBIRetrieval library is:
 * Incremental: You can add new images all over the time.
-* Scalable: Run as many server as you want. Client may search on all server.
+* Scalable: Run as many server as you want. Client performs search on all servers.
 * Flexible: Run as a simple app (command line) or use the JAR in your own JVM app/server (java import)
 * Opensource/Free: Apache 2.0
+
+There are 2 softwares from the same authors:
+* [CBIRetrieval](https://github.com/loic911/CBIRetrieval) (this repo): a java library for CBIR,
+* [CBIRest](https://github.com/loic911/CBIRestAPI): a server with a REST HTTP API with CBIRetrieval embedded.
+If you want to connect a software/webapp with a CBIR engine, you should use CBIRest.
 
 
 Quickstart:
