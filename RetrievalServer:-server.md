@@ -12,6 +12,14 @@ A CBIR retrieval search can be made on a server.
 
 StoreName (optional) can be MEMORY or REDIS. By default, it takes the value from the ConfigServer.prop file STORENAME
 
+### Storage
+
+A storage is a virtual space on the server. You can store all images inside a single storage but its not a perfect solution. The storage concept allows you to:
+
+* You can filter search by storage: If you have storages “a”, “b” and “c” , you can perform search requests only on storages “a” and “c”. Less data for the search computation so better performance. This is usefull if your images dataset may be split thanks specific criteria.
+* You can split your dataset: When you perform a search request, there will be as many threads as storages. When you add an image, there will be one thread for each storage. This means that if you perform a lot of search on all storages, its better to have N storages where N is the number of Core available in the server.
+
+
 ### Parameters/Config
 
 Check the ConfigServer.prop file
