@@ -1,7 +1,7 @@
 ## Retrieval server
 
 A retrieval server is the main part of the system. 
-The server has some storage where image can be indexed.
+The server has some storage (virtual space) where image can be indexed.
 A CBIR retrieval search can be made on a server.
 
 ### Execute
