@@ -50,6 +50,7 @@ The result may be something like this:
 
 Documentation:
 * [Home/Quickstart](https://github.com/loic911/CBIRetrieval/wiki)
+* [License/Authors](wiki/RetrievalServer:-authors)
 * [How to run a server](wiki/RetrievalServer:-server)
 * [How to index an image](wiki/RetrievalIndexer:-index-image)
 * [How to search for similar images](wiki/RetrievalClient:-search-image)
