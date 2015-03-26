@@ -16,6 +16,10 @@ There are 2 softwares from the same authors:
 * [CBIRest](https://github.com/loic911/CBIRestAPI): a server with a REST HTTP API with CBIRetrieval embedded.
 If you want to connect a software/webapp with a CBIR engine, you should use CBIRest.
 
+Requierement:
+
+* Java 8
+
 Installation:
 
 1. Download last release from [https://github.com/loic911/CBIRetrieval/releases](https://github.com/loic911/CBIRetrieval/releases)
