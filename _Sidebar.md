@@ -8,5 +8,5 @@ Documentation:
 * [How to list storages](https://github.com/loic911/CBIRetrieval/wiki/RetrievalIndexer:-list-storages)
 * [How to use Redis as database](https://github.com/loic911/CBIRetrieval/wiki/Use-Redis-as-database)
 * [How to have an HTTP REST API](https://github.com/loic911/CBIRetrieval/wiki/Rest-API)
-* How to improve performance
+* [How to improve performance] (https://github.com/loic911/CBIRetrieval/wiki/Improve-perf)
 * How to have a distribued architecture
