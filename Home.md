@@ -21,6 +21,10 @@ Installation:
 1. Download last release from [https://github.com/loic911/CBIRetrieval/releases](https://github.com/loic911/CBIRetrieval/releases)
 2. unzip CBIRetrieval-*.zip
 
+You can:
+* import target/JavaImageRetrieval-$VERSION.jar in your JVM application
+* use target/JavaImageRetrieval-$VERSION-with-dependencies.jar as a self-run application
+
 Quickstart:
 
     # Start 1 server on port 1234
