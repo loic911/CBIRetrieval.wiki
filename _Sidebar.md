@@ -1,5 +1,6 @@
 Documentation:
 * [Home/Quickstart](https://github.com/loic911/CBIRetrieval/wiki)
+* [License/Authors](wiki/RetrievalServer:-authors)
 * [How to run a server](https://github.com/loic911/CBIRetrieval/wiki/RetrievalServer:-server)
 * [How to index an image](https://github.com/loic911/CBIRetrieval/wiki/RetrievalIndexer:-index-image) 
 * [How to search for similar images](https://github.com/loic911/CBIRetrieval/wiki/RetrievalClient:-search-image)
