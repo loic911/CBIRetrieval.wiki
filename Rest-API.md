@@ -1,0 +1,1 @@
+CBIRest is a CBIR server with a REST API: [http://loic911.github.io/cbirest/](http://loic911.github.io/cbirest/)
