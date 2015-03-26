@@ -23,7 +23,7 @@ Installation:
 
 You can:
 * import target/JavaImageRetrieval-$VERSION.jar in your JVM application
-* use target/JavaImageRetrieval-$VERSION-with-dependencies.jar as a self-run application
+* use target/JavaImageRetrieval-$VERSION-with-dependencies.jar as a self-run application. All scripts undier bin/ directory use this jar.
 
 Quickstart:
 
