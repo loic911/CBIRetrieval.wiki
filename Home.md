@@ -57,6 +57,6 @@ Documentation:
 * [How to list images](wiki/RetrievalIndexer:-list-images)
 * [How to list storages](wiki/RetrievalIndexer:-list-storages)
 * [How to use Redis as database](wiki/Use-Redis-as-database)
-* How to have an HTTP REST API
+* [How to have an HTTP REST API](https://github.com/loic911/CBIRetrieval/wiki/Rest-API)
 * How to improve performance
 * How to have a distribued architecture
